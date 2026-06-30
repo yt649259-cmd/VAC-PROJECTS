@@ -1,0 +1,116 @@
+/* Custom CSS Variables & Setup */
+:root {
+    --primary-grad: linear-gradient(135deg, #ff6b6b 0%, #4ecdc4 100%);
+    --footer-grad: linear-gradient(135deg, #1f4068 0%, #162447 100%);
+    --card-form-grad: linear-gradient(135deg, #4158d0 0%, #c850c0 46%, #ffcc70 100%);
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+}
+
+/* Hero Slider Background Elements */
+.hero-section {
+    position: relative;
+    height: 80vh;
+    width: 100%;
+}
+
+.hero-section .carousel, 
+.hero-section .carousel-inner, 
+.hero-section .carousel-item {
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 2;
+}
+
+/* Glassmorphism Input Styling */
+.bg-blur {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.search-container input, .search-container select {
+    outline: none;
+}
+.search-container input::placeholder {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* Gradients Buttons & Frameworks */
+.btn-gradient {
+    background: var(--primary-grad);
+    border: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.btn-gradient:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(78, 205, 196, 0.4);
+}
+
+.form-gradient-card {
+    background: var(--card-form-grad);
+}
+
+.footer-gradient {
+    background: var(--footer-grad);
+}
+
+/* Destination Card Animations */
+.destination-card {
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+.destination-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.15) !important;
+}
+.card-img-wrapper {
+    overflow: hidden;
+    height: 220px;
+}
+.card-img-wrapper img {
+    transition: transform 0.5s ease;
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+}
+.destination-card:hover .card-img-wrapper img {
+    transform: scale(1.1);
+}
+
+/* Interactive Decorations */
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 3px;
+    background: var(--primary-grad);
+    border-radius: 2px;
+}
+
+.shadow-inner {
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.06);
+}
+
+/* Quote Layout Customization */
+.quote-text {
+    font-style: italic;
+    font-size: 1.25rem;
+}
